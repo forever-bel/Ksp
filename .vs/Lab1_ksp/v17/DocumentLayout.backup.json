@@ -1,0 +1,137 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\\u0410\u0440\u0441\u0435\u043D\u0438\u0439\\source\\repos\\Lab1_ksp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{47B01D36-A79E-4E67-91CA-17095B367972}|Lab1_ksp\\Lab1_ksp.csproj|C:\\Users\\\u0410\u0440\u0441\u0435\u043D\u0438\u0439\\source\\repos\\Lab1_ksp\\lab1_ksp\\catalog.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{47B01D36-A79E-4E67-91CA-17095B367972}|Lab1_ksp\\Lab1_ksp.csproj|solutionrelative:lab1_ksp\\catalog.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\\u0410\u0440\u0441\u0435\u043D\u0438\u0439\\source\\repos\\Lab1_ksp\\Lab1_ksp\\script.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Lab1_ksp\\script.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\\u0410\u0440\u0441\u0435\u043D\u0438\u0439\\source\\repos\\Lab1_ksp\\Lab1_ksp\\style.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Lab1_ksp\\style.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{47B01D36-A79E-4E67-91CA-17095B367972}|Lab1_ksp\\Lab1_ksp.csproj|C:\\Users\\\u0410\u0440\u0441\u0435\u043D\u0438\u0439\\source\\repos\\Lab1_ksp\\lab1_ksp\\siamese.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{47B01D36-A79E-4E67-91CA-17095B367972}|Lab1_ksp\\Lab1_ksp.csproj|solutionrelative:lab1_ksp\\siamese.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{47B01D36-A79E-4E67-91CA-17095B367972}|Lab1_ksp\\Lab1_ksp.csproj|c:\\users\\\u0430\u0440\u0441\u0435\u043D\u0438\u0439\\source\\repos\\lab1_ksp\\lab1_ksp\\mainecoon.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{47B01D36-A79E-4E67-91CA-17095B367972}|Lab1_ksp\\Lab1_ksp.csproj|solutionrelative:lab1_ksp\\mainecoon.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{47B01D36-A79E-4E67-91CA-17095B367972}|Lab1_ksp\\Lab1_ksp.csproj|C:\\Users\\\u0410\u0440\u0441\u0435\u043D\u0438\u0439\\source\\repos\\Lab1_ksp\\lab1_ksp\\index.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{47B01D36-A79E-4E67-91CA-17095B367972}|Lab1_ksp\\Lab1_ksp.csproj|solutionrelative:lab1_ksp\\index.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{47B01D36-A79E-4E67-91CA-17095B367972}|Lab1_ksp\\Lab1_ksp.csproj|C:\\Users\\\u0410\u0440\u0441\u0435\u043D\u0438\u0439\\source\\repos\\Lab1_ksp\\lab1_ksp\\british.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{47B01D36-A79E-4E67-91CA-17095B367972}|Lab1_ksp\\Lab1_ksp.csproj|solutionrelative:lab1_ksp\\british.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "script.js",
+              "DocumentMoniker": "C:\\Users\\\u0410\u0440\u0441\u0435\u043D\u0438\u0439\\source\\repos\\Lab1_ksp\\Lab1_ksp\\script.js",
+              "RelativeDocumentMoniker": "Lab1_ksp\\script.js",
+              "ToolTip": "C:\\Users\\\u0410\u0440\u0441\u0435\u043D\u0438\u0439\\source\\repos\\Lab1_ksp\\Lab1_ksp\\script.js",
+              "RelativeToolTip": "Lab1_ksp\\script.js",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADcAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2026-03-24T08:25:18.025Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "style.css",
+              "DocumentMoniker": "C:\\Users\\\u0410\u0440\u0441\u0435\u043D\u0438\u0439\\source\\repos\\Lab1_ksp\\Lab1_ksp\\style.css",
+              "RelativeDocumentMoniker": "Lab1_ksp\\style.css",
+              "ToolTip": "C:\\Users\\\u0410\u0440\u0441\u0435\u043D\u0438\u0439\\source\\repos\\Lab1_ksp\\Lab1_ksp\\style.css",
+              "RelativeToolTip": "Lab1_ksp\\style.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2026-03-23T16:51:10.982Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "mainecoon.html",
+              "DocumentMoniker": "C:\\Users\\\u0410\u0440\u0441\u0435\u043D\u0438\u0439\\source\\repos\\Lab1_ksp\\Lab1_ksp\\mainecoon.html",
+              "RelativeDocumentMoniker": "Lab1_ksp\\mainecoon.html",
+              "ToolTip": "C:\\Users\\\u0410\u0440\u0441\u0435\u043D\u0438\u0439\\source\\repos\\Lab1_ksp\\Lab1_ksp\\mainecoon.html",
+              "RelativeToolTip": "Lab1_ksp\\mainecoon.html",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2026-03-17T18:30:29.273Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "british.html",
+              "DocumentMoniker": "C:\\Users\\\u0410\u0440\u0441\u0435\u043D\u0438\u0439\\source\\repos\\Lab1_ksp\\Lab1_ksp\\british.html",
+              "RelativeDocumentMoniker": "Lab1_ksp\\british.html",
+              "ToolTip": "C:\\Users\\\u0410\u0440\u0441\u0435\u043D\u0438\u0439\\source\\repos\\Lab1_ksp\\Lab1_ksp\\british.html",
+              "RelativeToolTip": "Lab1_ksp\\british.html",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2026-03-17T18:29:58.057Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "siamese.html",
+              "DocumentMoniker": "C:\\Users\\\u0410\u0440\u0441\u0435\u043D\u0438\u0439\\source\\repos\\Lab1_ksp\\Lab1_ksp\\siamese.html",
+              "RelativeDocumentMoniker": "Lab1_ksp\\siamese.html",
+              "ToolTip": "C:\\Users\\\u0410\u0440\u0441\u0435\u043D\u0438\u0439\\source\\repos\\Lab1_ksp\\Lab1_ksp\\siamese.html",
+              "RelativeToolTip": "Lab1_ksp\\siamese.html",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACkAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2026-03-17T17:19:40.162Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "catalog.html",
+              "DocumentMoniker": "C:\\Users\\\u0410\u0440\u0441\u0435\u043D\u0438\u0439\\source\\repos\\Lab1_ksp\\Lab1_ksp\\catalog.html",
+              "RelativeDocumentMoniker": "Lab1_ksp\\catalog.html",
+              "ToolTip": "C:\\Users\\\u0410\u0440\u0441\u0435\u043D\u0438\u0439\\source\\repos\\Lab1_ksp\\Lab1_ksp\\catalog.html",
+              "RelativeToolTip": "Lab1_ksp\\catalog.html",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2026-03-17T17:19:27.808Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "index.html",
+              "DocumentMoniker": "C:\\Users\\\u0410\u0440\u0441\u0435\u043D\u0438\u0439\\source\\repos\\Lab1_ksp\\Lab1_ksp\\index.html",
+              "RelativeDocumentMoniker": "Lab1_ksp\\index.html",
+              "ToolTip": "C:\\Users\\\u0410\u0440\u0441\u0435\u043D\u0438\u0439\\source\\repos\\Lab1_ksp\\Lab1_ksp\\index.html",
+              "RelativeToolTip": "Lab1_ksp\\index.html",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2026-03-17T17:19:08.988Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

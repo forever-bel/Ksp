@@ -1,0 +1,2 @@
+C:\Users\Арсений\source\repos\Lab1_ksp\Lab1_ksp\obj\Debug\Lab1_ksp.csproj.AssemblyReference.cache
+C:\Users\Арсений\source\repos\Lab1_ksp\Lab1_ksp\obj\Debug\Lab1_ksp.csproj.CoreCompileInputs.cache

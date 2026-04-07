@@ -1,0 +1,69 @@
+﻿<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Каталог пород - Мир котов</title>
+    <link rel="stylesheet" type="text/css" href="style.css">
+</head>
+<body>
+
+    <h3>Меню</h3>
+    <ul>
+        <li><a href="index.html">Главная</a></li>
+        <li><a href="catalog.html">Каталог пород</a></li>
+    </ul>
+
+    <hr>
+
+    <h1>Мир котов</h1>
+
+    <h2>Каталог пород</h2>
+
+    <!-- Фильтр -->
+    <div class="filter">
+        <button class="filter-btn" data-category="all">Все</button>
+        <button class="filter-btn" data-category="british">Британские</button>
+        <button class="filter-btn" data-category="siamese">Сиамские</button>
+        <button class="filter-btn" data-category="mainecoon">Мейн-куны</button>
+    </div>
+
+    <!-- Товары -->
+    <div class="product" data-category="siamese">
+        <img src="images/сиамский.jpg" alt="Сиамский кот" width="100" height="135">
+        <p><a href="siamese.html">Сиамский кот (подробнее)</a></p>
+        <button class="add-to-cart" data-name="Сиамский кот" data-price="15000">
+            Добавить в корзину<br>
+            15000 руб.
+        </button>
+    </div>
+
+    <div class="product" data-category="british">
+        <img src="images/британский.jpg" alt="Британский кот" width="100" height="125">
+        <p><a href="british.html">Британский кот (подробнее)</a></p>
+        <button class="add-to-cart" data-name="Британский кот" data-price="12000">
+            Добавить в корзину<br>
+            12000 руб.
+        </button>
+    </div>
+
+    <div class="product" data-category="mainecoon">
+        <img src="images/мэйнкун.jpg" alt="Мейн-кун" width="100" height="125">
+        <p><a href="mainecoon.html">Мейн-кун (подробнее)</a></p>
+        <button class="add-to-cart" data-name="Мейн-кун" data-price="20000">
+            Добавить в корзину<br>
+            20000 руб.
+        </button>
+    </div>
+
+    <!-- Корзина -->
+    <h3>Корзина</h3>
+    <ul id="cart-items"></ul>
+    <p id="cart-total">Итого: 0 руб.</p>
+    <button id="clear-cart-btn">Очистить корзину</button>
+    <button id="checkout-btn">Оплатить</button>
+    <hr>
+    <p>&copy; Все права защищены</p>
+
+    <script src="script.js"></script>
+</body>
+</html>
