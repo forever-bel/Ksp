@@ -1,17 +1,32 @@
 ﻿let cart = [];
 
+const saveCartToLocalStorage = () => {
+    localStorage.setItem("cart", JSON.stringify(cart));
+};
+
+const loadCartFromLocalStorage = () => {
+    const savedCart = localStorage.getItem("cart");
+    if (savedCart) {
+        cart = JSON.parse(savedCart);
+        renderCart();
+    }
+};
+
 const addToCart = (productName, productPrice) => {
     cart.push({ name: productName, price: productPrice });
+    saveCartToLocalStorage();
     renderCart();
 };
 
 const removeFromCart = (index) => {
     cart.splice(index, 1);
+    saveCartToLocalStorage();
     renderCart();
 };
 
 const clearCart = () => {
     cart = [];
+    saveCartToLocalStorage();
     renderCart();
 };
 
@@ -91,3 +106,5 @@ const checkoutBtn = document.getElementById("checkout-btn");
 if (checkoutBtn) {
     checkoutBtn.addEventListener("click", checkout);
 }
+
+loadCartFromLocalStorage();
